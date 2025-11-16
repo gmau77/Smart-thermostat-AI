@@ -1,0 +1,105 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configuration du thermostat intelligent",
+        "description": "Configurez votre thermostat intelligent",
+        "data": {
+          "name": "Nom de la pièce",
+          "heater_entity": "Radiateur (entité climate)",
+          "temperature_sensor": "Capteur de température",
+          "humidity_sensor": "Capteur d'humidité (optionnel)"
+        }
+      },
+      "sensors": {
+        "title": "Capteurs de détection",
+        "description": "Configurez les capteurs (fenêtres = priorité haute, portes = priorité normale)",
+        "data": {
+          "presence_sensor": "Capteur de présence (optionnel)",
+          "window_sensors": "Capteurs de FENÊTRES (air extérieur direct)",
+          "door_sensors": "Capteurs de PORTES (circulation intérieure)"
+        }
+      },
+      "persons_zones": {
+        "title": "Personnes et zones de travail",
+        "description": "{persons_found} personne(s) trouvée(s). Pour chaque personne, sélectionnez sa zone de travail.\n\nPersonnes disponibles :\n{persons_list}",
+        "data": {
+          "persons": "Personnes à suivre (optionnel)"
+        }
+      },
+      "weather": {
+        "title": "Données météorologiques",
+        "description": "Optimisation avec données météo (gain solaire, vent, tempête, alertes)",
+        "data": {
+          "weather_temperature": "Température extérieure (optionnel)",
+          "weather_humidity": "Humidité extérieure (optionnel)",
+          "solar_radiation": "Radiation solaire (optionnel)",
+          "wind_speed": "Vitesse MOYENNE du vent (optionnel)",
+          "wind_gust": "RAFALES de vent - détection tempête (optionnel)",
+          "wind_direction": "Direction du vent - cardinal ou degrés (optionnel)",
+          "weather_alert": "Alerte météo - ex: Météo-France (optionnel)"
+        }
+      },
+      "temperatures": {
+        "title": "Températures cibles",
+        "description": "Définissez les températures pour chaque mode",
+        "data": {
+          "temp_comfort": "Température Confort (°C)",
+          "temp_comfort_minus_1": "Température Confort -1°C",
+          "temp_comfort_minus_2": "Température Confort -2°C",
+          "temp_eco": "Température Éco/Absence (°C)",
+          "hysteresis": "Hystérésis (°C)"
+        }
+      },
+      "delays": {
+        "title": "Délais et temporisations",
+        "description": "Configurez les délais de réaction",
+        "data": {
+          "window_open_delay": "Délai avant arrêt si fenêtre ouverte",
+          "absence_delay": "Délai avant passage en mode Éco",
+          "work_min_time": "Temps minimum au travail pour détection de retour",
+          "return_timeout": "Délai après départ du travail avant mode Éco",
+          "learning_days": "Nombre de jours pour l'apprentissage"
+        },
+        "data_description": {
+          "window_open_delay": "Temps d'attente avant de couper le chauffage quand une fenêtre s'ouvre",
+          "absence_delay": "Durée d'absence avant d'activer le mode Éco",
+          "work_min_time": "Durée minimale au travail pour détecter un retour à la maison",
+          "return_timeout": "Temps d'attente après le départ du travail avant de passer en Éco",
+          "learning_days": "Nombre de jours d'historique pour l'apprentissage intelligent"
+        }
+      },
+      "season": {
+        "title": "Saison et automatisation",
+        "description": "Configuration de la saison pour l'optimisation",
+        "data": {
+          "auto_season": "Détection automatique de la saison",
+          "season": "Saison manuelle (si auto désactivé)"
+        }
+      }
+    },
+    "error": {
+      "missing_required": "Veuillez remplir tous les champs obligatoires",
+      "entity_not_found": "L'entité n'existe pas",
+      "invalid_temperature": "Température invalide"
+    },
+    "abort": {
+      "already_configured": "Cette pièce est déjà configurée"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options du thermostat",
+        "description": "Modifiez les paramètres",
+        "data": {
+          "temp_comfort": "Température Confort (°C)",
+          "temp_comfort_minus_1": "Température Confort -1°C",
+          "temp_comfort_minus_2": "Température Confort -2°C",
+          "temp_eco": "Température Éco/Absence (°C)",
+          "season": "Saison actuelle"
+        }
+      }
+    }
+  }
+}

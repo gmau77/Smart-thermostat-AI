@@ -1,0 +1,96 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Smart Thermostat Configuration",
+        "description": "Configure your smart thermostat",
+        "data": {
+          "name": "Room name",
+          "heater_entity": "Heater (climate entity)",
+          "temperature_sensor": "Temperature sensor",
+          "humidity_sensor": "Humidity sensor (optional)"
+        }
+      },
+      "sensors": {
+        "title": "Detection sensors",
+        "description": "Configure presence and opening sensors",
+        "data": {
+          "presence_sensor": "Presence sensor (optional)",
+          "window_sensors": "Window sensors (optional)",
+          "door_sensors": "Door sensors (optional)"
+        }
+      },
+      "persons_zones": {
+        "title": "Persons and work zones",
+        "description": "{persons_found} person(s) and {zones_found} zone(s) found",
+        "data": {
+          "persons": "Persons to track (optional)"
+        }
+      },
+      "weather": {
+        "title": "Weather data",
+        "description": "Configure weather sensors for optimization",
+        "data": {
+          "weather_temperature": "Outdoor temperature (optional)",
+          "weather_humidity": "Outdoor humidity (optional)",
+          "solar_radiation": "Solar radiation (optional)",
+          "wind_speed": "Wind speed (optional)",
+          "wind_direction": "Wind direction (optional)"
+        }
+      },
+      "temperatures": {
+        "title": "Target temperatures",
+        "description": "Set temperatures for each mode",
+        "data": {
+          "temp_comfort": "Comfort temperature (°C)",
+          "temp_comfort_minus_1": "Comfort -1°C temperature",
+          "temp_comfort_minus_2": "Comfort -2°C temperature",
+          "temp_eco": "Eco/Away temperature (°C)",
+          "hysteresis": "Hysteresis (°C)"
+        }
+      },
+      "delays": {
+        "title": "Delays and timeouts",
+        "description": "Configure reaction delays",
+        "data": {
+          "window_open_delay": "Delay before turning off if window opens",
+          "absence_delay": "Delay before switching to Eco mode",
+          "work_min_time": "Minimum time at work to detect return",
+          "return_timeout": "Timeout after leaving work before Eco mode",
+          "learning_days": "Number of days for learning"
+        }
+      },
+      "season": {
+        "title": "Season and automation",
+        "description": "Season configuration for optimization",
+        "data": {
+          "auto_season": "Automatic season detection",
+          "season": "Manual season (if auto disabled)"
+        }
+      }
+    },
+    "error": {
+      "missing_required": "Please fill all required fields",
+      "entity_not_found": "Entity not found",
+      "invalid_temperature": "Invalid temperature"
+        },
+    "abort": {
+      "already_configured": "This room is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Thermostat options",
+        "description": "Modify settings",
+        "data": {
+          "temp_comfort": "Comfort temperature (°C)",
+          "temp_comfort_minus_1": "Comfort -1°C temperature",
+          "temp_comfort_minus_2": "Comfort -2°C temperature",
+          "temp_eco": "Eco/Away temperature (°C)",
+          "season": "Current season"
+        }
+      }
+    }
+  }
+}
